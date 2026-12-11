@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Consume Station Bridge</title>
+    <style>
+      body {
+        width: 290px;
+        margin: 0;
+        padding: 14px;
+        background: #0d0f14;
+        color: #e4e4e7;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 12px;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 13.5px;
+      }
+      p {
+        margin: 0 0 10px;
+        color: #a1a1aa;
+        line-height: 1.4;
+      }
+      label {
+        display: block;
+        margin-bottom: 4px;
+        color: #d4d4d8;
+        font-weight: 500;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 7px 9px;
+        border-radius: 7px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background: #141821;
+        color: #f4f4f5;
+        font-family: Consolas, monospace;
+        font-size: 11.5px;
+      }
+      button {
+        margin-top: 10px;
+        width: 100%;
+        padding: 7px;
+        border: none;
+        border-radius: 7px;
+        background: #38bdf8;
+        color: #082f49;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .status {
+        margin-top: 10px;
+        padding: 7px 9px;
+        border-radius: 7px;
+        background: #141821;
+        font-size: 11px;
+        color: #a1a1aa;
+      }
+      .ok { color: #34d399; }
+      .err { color: #fb7185; }
+    </style>
+  </head>
+  <body>
+    <h1>Consume Station Bridge</h1>
+    <p>Pega el token local desde <strong>Ajustes → Copiar token local</strong> en Consume Station.</p>
+    <label for="token">Token local</label>
+    <input id="token" type="password" placeholder="Pega aquí tu token..." />
+    <button id="save">Guardar y probar conexión</button>
+    <div id="status" class="status">Comprobando servicio local...</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+dist/
+node_modules/
+src/ui/dist/
+src/host/wwwroot/
+*.tsbuildinfo
+*.user
+*.suo
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
